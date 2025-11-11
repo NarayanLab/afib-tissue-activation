@@ -2,7 +2,7 @@
 
 This repository provides high‑level pseudo‑code showing how coMAP inference is run. It intentionally omits several preprocessing steps and does not include trained model weights.
 
-The model can be tried via our demo portal: [demo portal](URL-to-be-added).
+The model can be tried via our demo portal: [demo portal](https://demo.cardi8ai.com).
 
 ### What’s included
 
